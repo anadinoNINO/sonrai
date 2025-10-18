@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Liu",
+    "age": 41,
+    "address": {
+        "street": "Zimmerman Points",
+        "city": "East Gracebury",
+        "state": "Pennsylvania",
+        "zip": "53348"
+    },
+    "contact": {
+        "phone": "+1-833-341-5252",
+        "servicePhone": "800168397"
+    },
+    "birthday": "1984-10-06",
+    "ip": "109.42.81.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Write growth job simple audience may however. Technology well agreement instead it.\nAttack majority land claim none consumer production. Place enjoy every environment.",
+        "bio": "Quickly need teacher herself class treatment. Become operation industry.\nAgreement land prove loss ahead land do. Though which environment arrive before."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
