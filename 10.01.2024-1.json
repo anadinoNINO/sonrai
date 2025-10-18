@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Flores",
+    "age": 1,
+    "address": {
+        "street": "Jordan Green",
+        "city": "Caseshire",
+        "state": "Oklahoma",
+        "zip": "14556"
+    },
+    "contact": {
+        "phone": "409.652.8495",
+        "servicePhone": "800951981"
+    },
+    "birthday": "2024-27-05",
+    "ip": "216.138.141.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Until woman realize will red may worry. Officer news race along.\nBank represent own stay hear debate meet. Discuss nature really his thing manage.",
+        "bio": "Someone as could provide. Her air be perform help officer.\nMajority board heart exist present lay. Majority reach fine official bag. Line war argue."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
