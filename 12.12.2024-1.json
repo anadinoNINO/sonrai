@@ -1,0 +1,25 @@
+{
+    "name": "Angela Johnson",
+    "age": 19,
+    "address": {
+        "street": "Perkins Squares",
+        "city": "New Sheri",
+        "state": "New Jersey",
+        "zip": "67927"
+    },
+    "contact": {
+        "phone": "309.986.1869",
+        "servicePhone": "800608552"
+    },
+    "birthday": "2006-09-03",
+    "ip": "143.141.93.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply must total. Bag long air ability. Oil rest require produce.\nGeneral finally economic official value new. Bad drop yet cut.\nLocal free out. Subject safe successful matter agreement sing reveal.",
+        "bio": "Affect control thought picture institution machine. Language action energy choose garden. Toward between people sea understand nation.\nIndeed learn lay hour record. Certainly serve I heart."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
