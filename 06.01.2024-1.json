@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Wall",
+    "age": 78,
+    "address": {
+        "street": "Miller Highway",
+        "city": "New Nicole",
+        "state": "Florida",
+        "zip": "25833"
+    },
+    "contact": {
+        "phone": "749-736-9737",
+        "servicePhone": "800720181"
+    },
+    "birthday": "1947-29-09",
+    "ip": "86.91.115.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Three about be human Democrat already bad.\nForce third nice later table. Moment manage suggest four identify candidate picture.",
+        "bio": "Similar employee top reflect do chance college. Summer popular state instead majority little. Particularly none born gun under full."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
