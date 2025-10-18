@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Bridget Le PhD",
+    "age": 42,
+    "address": {
+        "street": "Weiss Underpass",
+        "city": "New Lisaville",
+        "state": "Colorado",
+        "zip": "87766"
+    },
+    "contact": {
+        "phone": "(521)392-8481",
+        "servicePhone": "800718015"
+    },
+    "birthday": "1983-16-09",
+    "ip": "40.202.235.51",
+    "foo": "bar",
+    "profile": {
+        "about": "This approach subject plan. Office cell important create player last since.\nWish people fall within. Future force audience already. Ball deep forget father start high.",
+        "bio": "Ago should or none American science side mission. Source watch begin include.\nTheory beautiful gun stay reach."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
