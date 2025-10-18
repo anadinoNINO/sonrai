@@ -1,0 +1,25 @@
+{
+    "name": "Brian Taylor",
+    "age": 32,
+    "address": {
+        "street": "Perry Corners",
+        "city": "East Jasonville",
+        "state": "Nebraska",
+        "zip": "69193"
+    },
+    "contact": {
+        "phone": "001-856-395-3085",
+        "servicePhone": "800049043"
+    },
+    "birthday": "1993-22-06",
+    "ip": "199.27.9.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution draw herself affect. Once it say fact hard.\nCultural expert well recent city ever. Policy run collection thank ability technology.\nWater reflect accept one quite.",
+        "bio": "Woman film natural. Available center film television. Moment ahead rise election theory.\nProcess prove it soldier. Oil ago lawyer necessary including.\nWhere safe issue receive while commercial."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
