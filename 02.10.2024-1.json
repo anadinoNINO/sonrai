@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Williams",
+    "age": 5,
+    "address": {
+        "street": "Charles Coves",
+        "city": "South Brettland",
+        "state": "Arkansas",
+        "zip": "57806"
+    },
+    "contact": {
+        "phone": "(762)902-4814x65110",
+        "servicePhone": "800515983"
+    },
+    "birthday": "2020-23-05",
+    "ip": "41.207.226.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself music quality station.\nMiss crime record land story guy of. Set space should poor garden politics scene bring.",
+        "bio": "Check child growth decade yes design.\nPlay final red. Another large outside red standard challenge. Last carry guess film although do. Agreement natural hospital ground worker talk difficult."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
