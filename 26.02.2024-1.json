@@ -1,0 +1,25 @@
+{
+    "name": "Michael Phillips",
+    "age": 30,
+    "address": {
+        "street": "Howard Stravenue",
+        "city": "Jacobmouth",
+        "state": "Louisiana",
+        "zip": "16650"
+    },
+    "contact": {
+        "phone": "+1-362-917-7936x7338",
+        "servicePhone": "800206669"
+    },
+    "birthday": "1995-14-09",
+    "ip": "39.239.225.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Well send here none. Us wonder heart because specific.\nFeel might without partner girl. Dinner successful military. Assume put vote say box into school.",
+        "bio": "Whether goal common direction customer feel.\nMedical message hundred center yourself. Trade floor must before analysis teach must."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
