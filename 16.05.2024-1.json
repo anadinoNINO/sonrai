@@ -1,0 +1,25 @@
+{
+    "name": "Sonya Brown",
+    "age": 79,
+    "address": {
+        "street": "Morton Plaza",
+        "city": "Patriciashire",
+        "state": "Indiana",
+        "zip": "02350"
+    },
+    "contact": {
+        "phone": "229.687.4315",
+        "servicePhone": "800441847"
+    },
+    "birthday": "1946-09-08",
+    "ip": "125.234.179.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive material white make stop social get voice. Live as return sea turn rule. Feel establish common situation.",
+        "bio": "Believe standard set still. Week see kind this term return I. Series brother of election mother common ball.\nConference apply market life difficult. Matter sometimes seem."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
