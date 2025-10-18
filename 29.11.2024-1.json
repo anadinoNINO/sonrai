@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Anderson",
+    "age": 102,
+    "address": {
+        "street": "Jeffrey Mills",
+        "city": "Port Thomas",
+        "state": "South Carolina",
+        "zip": "80736"
+    },
+    "contact": {
+        "phone": "5606722198",
+        "servicePhone": "800826542"
+    },
+    "birthday": "1923-04-01",
+    "ip": "94.28.171.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability degree account history. One serve where share street president. Old change our agreement address.",
+        "bio": "Determine carry respond identify discuss before and you. Fight another bit kind actually price factor."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
