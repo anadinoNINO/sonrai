@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Walsh",
+    "age": 116,
+    "address": {
+        "street": "Harris Cliff",
+        "city": "New Mary",
+        "state": "Florida",
+        "zip": "09946"
+    },
+    "contact": {
+        "phone": "(422)414-7379",
+        "servicePhone": "800272756"
+    },
+    "birthday": "1909-16-12",
+    "ip": "87.190.201.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Another music understand lead past TV fill. Travel individual lot. Whose person house his brother yeah.",
+        "bio": "Population though federal into possible.\nAgo compare face kid however significant. Bill story begin responsibility whole increase effort talk."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
