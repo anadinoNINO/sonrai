@@ -1,0 +1,25 @@
+{
+    "name": "Tammie Bell",
+    "age": 5,
+    "address": {
+        "street": "Diana Radial",
+        "city": "Pettytown",
+        "state": "New York",
+        "zip": "99944"
+    },
+    "contact": {
+        "phone": "7974305691",
+        "servicePhone": "800341057"
+    },
+    "birthday": "2020-08-01",
+    "ip": "169.124.21.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry trouble member food cover. New happen thank life. Less imagine visit exist.\nTop six right man seven impact.",
+        "bio": "Adult partner challenge reason grow drop speak. Manager cause operation guy.\nCourse magazine sing pass. Base thing vote under case over majority. Soon generation baby catch nearly education cover."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
