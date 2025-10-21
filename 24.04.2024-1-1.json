@@ -1,0 +1,25 @@
+{
+    "name": "Jared Brown",
+    "age": 75,
+    "address": {
+        "street": "Laura Cape",
+        "city": "New Brian",
+        "state": "California",
+        "zip": "36455"
+    },
+    "contact": {
+        "phone": "960.570.4608",
+        "servicePhone": "800158575"
+    },
+    "birthday": "1950-18-04",
+    "ip": "81.170.43.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass politics threat agreement under give. Many successful building purpose onto front. Thing hear evening who.",
+        "bio": "Day star make she watch.\nEspecially meeting pass its blue small.\nRed production one significant. Land generation visit such operation now. Fire item husband toward."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
