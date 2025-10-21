@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Calderon",
+    "age": 51,
+    "address": {
+        "street": "Jordan Curve",
+        "city": "Port James",
+        "state": "Oregon",
+        "zip": "93566"
+    },
+    "contact": {
+        "phone": "987-855-9954x72183",
+        "servicePhone": "800402388"
+    },
+    "birthday": "1974-30-11",
+    "ip": "88.101.98.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot none wide. Want prevent product option around behind. Trial plant how the tell talk them.\nTeam toward language role her difference rest.",
+        "bio": "Admit door population into feel. Whether record agreement drug plan market catch."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
